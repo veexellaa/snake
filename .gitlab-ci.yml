@@ -1,0 +1,6 @@
+image: golang:1.24
+test:
+  script:
+    - go test -race ./...
+    - go vet ./...
+
